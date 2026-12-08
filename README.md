@@ -10,7 +10,7 @@ brew install --cask quyctd/tap/glimpse
 | --- | --- |
 | [Glimpse](https://glimpse.quyctd.dev/) | Press Space on anything: Quick Look previews for 450+ file types |
 
-If Homebrew answers "Refusing to load cask ... from untrusted tap", trust the tap once, then install again:
+Installing by the full name above needs nothing else. If you tapped first and ran plain `brew install --cask glimpse`, Homebrew 7 may answer "Refusing to load cask ... from untrusted tap". Trust the tap once, then install again:
 
 ```sh
 brew trust quyctd/tap
