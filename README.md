@@ -10,6 +10,12 @@ brew install --cask quyctd/tap/glimpse
 | --- | --- |
 | [Glimpse](https://glimpse.quyctd.dev/) | Press Space on anything: Quick Look previews for 450+ file types |
 
+If Homebrew answers "Refusing to load cask ... from untrusted tap", trust the tap once, then install again:
+
+```sh
+brew trust quyctd/tap
+```
+
 Glimpse updates itself (Sparkle), so `brew upgrade` skips it unless you pass `--greedy`.
 
 ## Releasing a new Glimpse version
